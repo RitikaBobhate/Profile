@@ -92,18 +92,7 @@
 
 ---
 
-### 📊 GitHub Analytics
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Stats-Coming_Soon-4F7FFF?style=for-the-badge&labelColor=0d1117" />
-  <img src="https://img.shields.io/badge/Top_Langs-Coming_Soon-4F7FFF?style=for-the-badge&labelColor=0d1117" />
-</p>
-
-<p align="center">
-  <i>⏳ Building something awesome — check back after I push some repos!</i>
-</p>
-
----
 
 ### 🏆 Achievements & Leadership
 
