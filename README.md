@@ -19,7 +19,6 @@
 <p align="center">
   <img src="https://img.shields.io/badge/YouTube-🎥-FF0000?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0d1117" />
   <img src="https://img.shields.io/badge/LinkedIn-🔹-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117" />
-  <img src="https://komarev.com/ghpvc/?username=RitikaBobhate&label=Profile%20Views&color=4f7fff&style=flat-square" alt="Profile Views" />
 </p>
 
 ---
@@ -94,14 +93,13 @@
 ---
 
 ### 📊 GitHub Analytics
-
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=RitikaBobhate&show_icons=true&theme=radical&bg_color=0d1117&border_color=30363d&hide_border=true" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RitikaBobhate&layout=compact&theme=radical&bg_color=0d1117&border_color=30363d&hide_border=true" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=RitikaBobhate&show_icons=true&theme=radical&bg_color=0d1117&border_color=30363d&hide_border=true" width="48%" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RitikaBobhate&layout=compact&theme=radical&bg_color=0d1117&border_color=30363d&hide_border=true" width="48%" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=RitikaBobhate&theme=radical&no-frame=true&row=2&column=3" />
+  <img src="https://github-profile-trophy.vercel.app/?username=RitikaBobhate&theme=radical&no-frame=true&row=2&column=3" alt="Trophies" />
 </p>
 
 ---
