@@ -93,13 +93,14 @@
 ---
 
 ### 📊 GitHub Analytics
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=RitikaBobhate&show_icons=true&theme=radical&bg_color=0d1117&border_color=30363d&hide_border=true" width="48%" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RitikaBobhate&layout=compact&theme=radical&bg_color=0d1117&border_color=30363d&hide_border=true" width="48%" alt="Top Languages" />
+  <img src="https://img.shields.io/badge/Stats-Coming_Soon-4F7FFF?style=for-the-badge&labelColor=0d1117" />
+  <img src="https://img.shields.io/badge/Top_Langs-Coming_Soon-4F7FFF?style=for-the-badge&labelColor=0d1117" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=RitikaBobhate&theme=radical&no-frame=true&row=2&column=3" alt="Trophies" />
+  <i>⏳ Building something awesome — check back after I push some repos!</i>
 </p>
 
 ---
