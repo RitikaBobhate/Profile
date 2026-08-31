@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=4F7FFF&center=true&vCenter=true&width=435&lines=Hello+World!+I'm+Ritika+%F0%9F%91%A9%F0%9F%8F%BB%E2%80%8D%F0%9F%92%BB;+%7C+Full+Stack+%7C+Data+Analytics+AI%2FML;Building+Intelligent+Systems" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=4F7FFF&center=true&vCenter=true&width=435&lines=Hello+World!+I'm+Ritika+%F0%9F%91%A9%F0%9F%8F%BB%E2%80%8D%F0%9F%92%BB;+%7C+Full+Stack+%7C+Data+Analytics+%7C+AI%2FML%7C;Building+Intelligent+Systems" alt="Typing SVG" />
 </p>
 
 <h1 align="center">⚡ Ritika Chandrakant Bobhate</h1>
