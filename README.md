@@ -4,7 +4,7 @@
 
 <h1 align="center">⚡ Ritika Chandrakant Bobhate</h1>
 <p align="center">
-  <strong>AI/ML Enthusiast</strong> · <strong>Full Stack Developer</strong> · <strong>Data Analytics Major</strong>
+  <strong> AI/ML Enthusiast</strong> · <strong>Full Stack Developer</strong> · <strong>Data Analytics Major</strong>
 </p>
 
 <p align="center">
